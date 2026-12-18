@@ -1,0 +1,13 @@
+{
+  "status": "GPU preflight only",
+  "mechanism": "Predictive temporal relation supervision: match signed4h and24h concentration changes, measured as absolute residual differences",
+  "not_smoothing": "Perfect sharp target peaks have zero relation loss. Constant bias also has zero relation loss so original point objective remains.",
+  "source": "Residual graph total variation idea from CvLoss, existing official-code review. Same-variable temporal edges differ from prior cross-variable C0/C1 graph; not a verbatim CvLoss reproduction.",
+  "budget": "Songhua seed2026 lr0.0001 10epochs4010updates Test42MSE exploratory",
+  "sampling": "Original T0 random permutation, not PhaseBatch",
+  "microbatch": "Sum valid-pair loss numerators from microbatches divided by full effective-batch pair counts; independently checked against full-batch value/gradient",
+  "weight": 0.5,
+  "reason": "At completed0.1checkpoint, median auxiliary gradient norm is3.16% of point-objective norm and is positively aligned with MSE/MAE in8/8 fixedTrain batches.0.5 raises this local ratio to approximately15.8%; not a generalization guarantee.",
+  "evidence": "TEMPORAL_OBJECTIVE_TRAIN_GRADIENTS.json",
+  "only_change": "Relation weight; no architecture or sampling changes"
+}

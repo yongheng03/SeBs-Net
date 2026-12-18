@@ -1,0 +1,9 @@
+{
+  "repository": "https://github.com/Secilia-Cxy/SOFTS",
+  "commit": "f5d35fd7c3e716b6383ce6d3cc42c131e32c3c44",
+  "url": "https://raw.githubusercontent.com/Secilia-Cxy/SOFTS/f5d35fd7c3e716b6383ce6d3cc42c131e32c3c44/models/SOFTS.py",
+  "source_sha256": "71cd0b1d72055ff71a313139bf1e9801351f7798c7b392f679a3befd7c2f16e1",
+  "extracted_star_sha256": "b1e659eefa35a63b884d28ebe6931e506cc996dbcad5fba5e5160c5861c2a933",
+  "adaptation": "Official STAR class unchanged; d_series64 d_core32; at each of ten historical patches, followed by zero-initialized residual scalar; global token bypasses STAR.",
+  "pooling": "Official stochastic pooling in training; softmax-weighted core in evaluation. No custom missingness weighting added."
+}

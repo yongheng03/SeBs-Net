@@ -1,0 +1,6 @@
+# Python 3.11; versions from the actual training environment.
+# Install the CUDA 11.8 build of torch separately when GPU execution is needed.
+torch==2.2.2
+numpy==1.23.5
+einops==0.8.1
+reformer-pytorch==1.4.4
